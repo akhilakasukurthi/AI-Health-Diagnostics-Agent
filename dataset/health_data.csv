@@ -1,0 +1,11 @@
+Age,Fever,Cough,Headache,Fatigue,Risk
+22,1,1,0,1,High
+30,1,0,1,1,Medium
+25,0,1,0,0,Low
+35,1,1,1,1,High
+40,0,0,1,0,Low
+50,1,1,1,1,High
+28,0,1,1,0,Medium
+45,1,0,1,1,Medium
+20,0,0,0,0,Low
+60,1,1,1,1,High
